@@ -1,7 +1,3 @@
-Brief description
-=====================
-This will be a multiplayer online first person 3D game focused on PVP using magic and spells. It will encourage cooperation between players, tactics and creation of custom spells.
-
 Key aspects (by priority)
 --------------------
 - fun to play - independent on players experience
