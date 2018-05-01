@@ -9,7 +9,9 @@ You can connect to my server running at `kobl.eu:55555` by running: `./myGame -c
 Spells can be customized in `spellBook.lua`. You might want to check out the "Spellsystem details" wiki page on Github.
 The spells are assigned to keys in file `controls.lua` 
 
-# Screenshots of the current version (v0.2)
+# Screenshots of the current version v0.4
+[[/screenshots/2018-05-01-202310_2560x1440_scrot.png|]]
+
+# Screenshots of version 0.2
 [[/screenshots/2017-09-13-212206_2560x1440_scrot.png|]]
 [[/screenshots/2017-09-13-212302_2560x1440_scrot.png|]]
-[[/screenshots/2017-09-13-212346_2560x1440_scrot.png|]]
