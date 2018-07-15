@@ -1,7 +1,11 @@
-## v0.5 - 7. 7. 2018
+## v0.5 - 1. 9. 2018
 - improved visual effects
 - visual effects when casting, on impact, spell in hands
 - 1 new spell effect
+
+## v0.4.1 - (released on 15. 7. 2018)
+- improve character movement
+- add updater in the distribution package
 
 ## v0.4 - 5. 5. 2018 (released on 1. 5. 2018)
 - display other players' names
