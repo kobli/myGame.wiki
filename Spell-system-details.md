@@ -45,7 +45,10 @@ Classes and their magic effects
 #### more spell ideas (ordered by importance and feasibility)
 - portals
 - cancel spell (for enemy structure destruction and, my own permanent spells, single use spell block (shield))
+- hold spell (blocks an enemy spell - could be that a player can have only several spells active containing the same effect)
 - baricade
+- tornado (lifts player up into the sky)
+- spawn a boulder (rolls downhill and deals damage if it hits a player according to its speed)
 - spell attribute altering field (the specified attribute of spells flying through this area will change)
 - mobile base that serves as a spawn point and can be relocated and captured(?) by the enemy -- (structure -> only builder can manipulate those?)
 - reporter? when something triggers the trigger, report ... (maybe show something on a map? or send msg to owner)
